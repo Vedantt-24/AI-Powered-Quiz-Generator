@@ -76,4 +76,4 @@ This project demonstrates:
 
 ## Author 
 
-Vedant Dhadke
+Vedant Dhadke.
